@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-Modular cryptography, seed recovery, Shamir Secret Sharing and deterministic security tooling.
+Modular cryptography, deterministic verification, seed recovery and security infrastructure.
 </p>
 
 <h1 align="center">Krunixbase</h1>

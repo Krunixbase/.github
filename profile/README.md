@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-SeedTools is an open-source deterministic security suite focused on Bitcoin recovery, self-custody and cryptographic key management.
+Modular cryptography, seed recovery, Shamir Secret Sharing and deterministic security tooling.
 </p>
 
 <h1 align="center">Krunixbase</h1>

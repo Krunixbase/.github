@@ -43,7 +43,7 @@ reproducible workflows and privacy-first tooling.
 Our mission is to build auditable and deterministic software
 for individuals and organizations operating in adversarial environments.
 
-Our focus is simple:
+Our focus includes:
 
 - Deterministic cryptographic workflows
 - Shamir Secret Sharing verification
@@ -52,6 +52,9 @@ Our focus is simple:
 - Compliance automation
 - Reproducible infrastructure
 - Privacy-first AI tooling
+- Deterministic verification frameworks
+- Evidence generation systems
+- Validation and auditing workflows
 
 Every component is designed around transparency, auditability and
 reproducibility.
@@ -64,9 +67,31 @@ reproducibility.
 |----------|-------------|
 | SeedTools | Deterministic toolkit for seed recovery and crypto forensics |
 | Shamir App | Audit-ready Shamir Secret Sharing platform |
+| Krunixbase Debugger | Deterministic validation, auditing and evidence-generation framework | 
 | Transcribe Assistant | Offline speech-to-text with zero telemetry |
 | Deterministic Signing Episodes | Research and implementation of deterministic signing models |
 | Agent AI Lab | Laboratory for AI agents and autonomous workflows |
+
+---
+
+## Verification Infrastructure
+
+Krunixbase is expanding beyond cryptographic tooling into deterministic
+verification infrastructure.
+
+Current research and development areas include:
+
+- Validation Frameworks
+- Evidence Chain Architecture
+- Audit Automation
+- Canonicalization Standards
+- Schema Validation
+- Hash Linking
+- Migration Frameworks
+- Deterministic Security Engineering
+
+The objective is to provide reproducible security workflows that remain
+auditable across long-lived systems.
 
 ---
 
@@ -85,6 +110,24 @@ Offline deterministic toolkit for:
 Repository:
 
 https://github.com/krunixbase/seedtools
+
+---
+
+### Krunixbase Debugger
+
+Deterministic verification and auditing framework focused on:
+
+- Validation reports
+- Evidence chains
+- Migration records
+- Schema validation
+- Canonicalization
+- Hash linking
+- Reproducible security workflows
+
+Repository:
+
+https://github.com/krunixbase/krunixbase-debugger
 
 ---
 
@@ -192,6 +235,8 @@ Current ecosystem technologies include:
 - Whisper / Faster-Whisper
 - Cryptographic Tooling
 - Shamir Secret Sharing
+- JSON Schema
+- Validation Frameworks
 
 ---
 
@@ -206,7 +251,10 @@ to rapid iteration.
 Current focus areas:
 
 - SeedTools development
+- Krunixbase Debugger
 - Deterministic signing research
+- Validation Frameworks
+- Evidence Chain Architecture
 - Shamir Secret Sharing validation
 - Privacy-first AI tooling
 - Cryptographic infrastructure

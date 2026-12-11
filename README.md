@@ -278,7 +278,7 @@ Please use GitHub Issues or Discussions to get involved.
 ## Contact
 
 - GitHub: https://github.com/krunixbase
-- Email: seedtoolssuite@gmail.com
+- Email: krunixbase@gmail.com
 
 ---
 

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-Modular cryptography, deterministic verification, seed recovery and security infrastructure.
+Modular cryptography, seed recovery, Shamir Secret Sharing and deterministic security tooling.
 </p>
 
 <h1 align="center">Krunixbase</h1>
@@ -63,14 +63,16 @@ reproducibility.
 
 ## Core Projects
 
-| Project | Description |
-|----------|-------------|
-| SeedTools | Deterministic toolkit for seed recovery and crypto forensics |
-| Shamir App | Audit-ready Shamir Secret Sharing platform |
-| Krunixbase Debugger | Deterministic validation, auditing and evidence-generation framework | 
-| Transcribe Assistant | Offline speech-to-text with zero telemetry |
-| Deterministic Signing Episodes | Research and implementation of deterministic signing models |
-| Agent AI Lab | Laboratory for AI agents and autonomous workflows |
+| Project                        | Description                                                                           |
+| ------------------------------ | ------------------------------------------------------------------------------------- |
+| SeedTools                      | Deterministic toolkit for seed recovery and crypto forensics                          |
+| SeedTools Ecosystem            | Central architecture, governance, documentation, and ecosystem integration standards  |
+| SeedTools Enterprise           | Enterprise-oriented infrastructure, integration, and deterministic business workflows |
+| Shamir App                     | Audit-ready Shamir Secret Sharing platform                                            |
+| Krunixbase Debugger            | Deterministic validation, auditing and evidence-generation framework                  |
+| Transcribe Assistant           | Offline speech-to-text with zero telemetry                                            |
+| Deterministic Signing Episodes | Research and implementation of deterministic signing models                           |
+| Agent AI Lab                   | Laboratory for AI agents and autonomous workflows                                     |
 
 ---
 
@@ -95,7 +97,7 @@ auditable across long-lived systems.
 
 ---
 
-## Flagship Project
+## Featured Projects
 
 ### SeedTools
 
@@ -110,6 +112,44 @@ Offline deterministic toolkit for:
 Repository:
 
 https://github.com/krunixbase/seedtools
+
+---
+
+### SeedTools Ecosystem
+
+Central documentation and architecture hub for the
+SeedTools Ecosystem.
+
+Focused on:
+
+- Ecosystem architecture standards
+- Deterministic documentation frameworks
+- Governance models
+- Repository and naming standards
+- Cross-project integration principles
+- Reproducible infrastructure specifications
+
+Repository:
+
+https://github.com/Krunixbase/seedtools-ecosystem
+
+---
+
+### SeedTools Enterprise
+
+Enterprise-oriented component of the SeedTools Ecosystem.
+
+Focused on:
+
+- Deterministic enterprise workflows
+- Enterprise integration architecture
+- Business process automation
+- Organizational verification workflows
+- Reproducible integration standards
+
+Repository:
+
+https://github.com/Krunixbase/seedtools-enterprise
 
 ---
 
@@ -250,6 +290,8 @@ to rapid iteration.
 
 Current focus areas:
 
+- SeedTools Ecosystem architecture and documentation
+- SeedTools Enterprise integration research
 - SeedTools development
 - Krunixbase Debugger
 - Deterministic signing research

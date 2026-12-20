@@ -14,7 +14,6 @@ Modular cryptography, seed recovery, Shamir Secret Sharing and deterministic sec
   <img src="https://img.shields.io/badge/SeedTools-Active-2962FF">
   <img src="https://img.shields.io/badge/Rust-Security-orange">
   <img src="https://img.shields.io/badge/Python-Tooling-blue">
-  <img src="https://img.shields.io/badge/Open_Source-MIT-success">
 </p>
 
 <p align="center">
@@ -63,16 +62,16 @@ reproducibility.
 
 ## Core Projects
 
-| Project                        | Description                                                                           |
-| ------------------------------ | ------------------------------------------------------------------------------------- |
-| SeedTools                      | Deterministic toolkit for seed recovery and crypto forensics                          |
-| SeedTools Ecosystem            | Central architecture, governance, documentation, and ecosystem integration standards  |
-| SeedTools Enterprise           | Enterprise-oriented infrastructure, integration, and deterministic business workflows |
-| Shamir App                     | Audit-ready Shamir Secret Sharing platform                                            |
-| Krunixbase Debugger            | Deterministic validation, auditing and evidence-generation framework                  |
-| Transcribe Assistant           | Offline speech-to-text with zero telemetry                                            |
-| Deterministic Signing Episodes | Research and implementation of deterministic signing models                           |
-| Agent AI Lab                   | Laboratory for AI agents and autonomous workflows                                     |
+| Project                        | Description                                                                                                             |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| SeedTools                      | Deterministic toolkit for seed recovery and crypto forensics                                                            |
+| SeedTools Ecosystem            | Central architecture, governance, documentation, and ecosystem integration standards                                    |
+| SeedTools Enterprise           | Enterprise infrastructure, integration architecture, deterministic workflows, and ransomware intelligence documentation |
+| Shamir App                     | Audit-ready Shamir Secret Sharing platform                                                                              |
+| Krunixbase Debugger            | Deterministic validation, auditing and evidence-generation framework                                                    |
+| Transcribe Assistant           | Offline speech-to-text with zero telemetry                                                                              |
+| Deterministic Signing Episodes | Research and implementation of deterministic signing models                                                             |
+| Agent AI Lab                   | Laboratory for AI agents and autonomous workflows                                                                       |
 
 ---
 

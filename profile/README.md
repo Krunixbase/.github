@@ -27,9 +27,9 @@ Deterministic Security Infrastructure
 Modular cryptography, Shamir Secret Sharing validation, seed analysis,
 compliance automation, AI tooling and reproducible security systems.
 
-https://github.com/krunixbase/seedtools •
-https://github.com/krunixbase •
-https://github.com/orgs/krunixbase/discussions
+- https://github.com/krunixbase/seedtools
+- https://github.com/krunixbase
+- https://github.com/orgs/krunixbase/discussions
 
 ---
 
